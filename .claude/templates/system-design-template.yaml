@@ -1,0 +1,166 @@
+# 系统设计学习模板
+# 适用于分布式系统、架构设计等主题
+
+template_name: "System Design"
+category: "system_design"
+estimated_duration: "5-6 hours"
+difficulty: "advanced"
+
+roadmap_template:
+  steps:
+    - step: 1
+      type: "theory"
+      title: "理解系统需求与约束"
+      duration: 60
+      objectives:
+        - "掌握需求分析方法"
+        - "理解系统约束"
+        - "学习容量规划"
+      tasks:
+        - "分析功能需求"
+        - "识别非功能需求"
+        - "计算系统容量"
+      verification:
+        questions:
+          - "系统的核心功能是什么？"
+          - "有哪些性能要求？"
+          - "预期的规模是多少？"
+
+    - step: 2
+      type: "theory"
+      title: "架构设计与权衡"
+      duration: 90
+      objectives:
+        - "设计高层架构"
+        - "选择技术栈"
+        - "理解设计权衡"
+      tasks:
+        - "绘制系统架构图"
+        - "设计数据模型"
+        - "选择合适的技术"
+      verification:
+        deliverables:
+          - "架构设计图"
+          - "技术选型文档"
+          - "设计决策记录"
+
+    - step: 3
+      type: "source_analysis"
+      title: "研究相似系统"
+      duration: 60
+      objectives:
+        - "学习业界最佳实践"
+        - "分析开源实现"
+        - "理解设计模式"
+      tasks:
+        - "研究类似系统架构"
+        - "分析关键组件实现"
+        - "总结设计模式"
+
+    - step: 4
+      type: "practice"
+      title: "实现核心组件"
+      duration: 120
+      objectives:
+        - "实现关键算法"
+        - "构建原型系统"
+        - "性能测试"
+      tasks:
+        - "实现核心功能"
+        - "编写测试用例"
+        - "进行压力测试"
+
+    - step: 5
+      type: "review"
+      title: "优化与扩展"
+      duration: 60
+      objectives:
+        - "识别瓶颈"
+        - "优化性能"
+        - "规划扩展"
+      tasks:
+        - "性能分析"
+        - "制定优化方案"
+        - "设计扩展策略"
+
+# 系统设计要素
+design_elements:
+  scalability:
+    - "水平扩展"
+    - "垂直扩展"
+    - "负载均衡"
+    - "分片策略"
+  
+  reliability:
+    - "故障检测"
+    - "故障恢复"
+    - "数据备份"
+    - "灾难恢复"
+  
+  performance:
+    - "缓存策略"
+    - "数据库优化"
+    - "异步处理"
+    - "CDN使用"
+  
+  security:
+    - "认证授权"
+    - "数据加密"
+    - "网络安全"
+    - "审计日志"
+
+# 设计模式库
+design_patterns:
+  - pattern: "微服务架构"
+    when_to_use: "需要独立部署和扩展"
+    pros: ["灵活性高", "故障隔离", "技术多样性"]
+    cons: ["复杂度高", "网络开销", "数据一致性"]
+  
+  - pattern: "事件驱动架构"
+    when_to_use: "需要松耦合和异步处理"
+    pros: ["解耦", "可扩展", "容错性"]
+    cons: ["调试困难", "最终一致性", "复杂度"]
+  
+  - pattern: "CQRS"
+    when_to_use: "读写负载差异大"
+    pros: ["性能优化", "扩展性", "灵活性"]
+    cons: ["复杂度", "数据同步", "一致性"]
+
+# 容量估算模板
+capacity_planning:
+  storage:
+    formula: "用户数 × 平均数据量 × 增长因子"
+    example: "1M users × 10MB × 1.5 = 15TB"
+  
+  bandwidth:
+    formula: "QPS × 平均请求大小"
+    example: "1000 QPS × 10KB = 10MB/s"
+  
+  compute:
+    formula: "并发用户数 × CPU占用 / 核心数"
+    example: "10000 × 0.1 / 4 = 250 instances"
+
+# 技术选型决策树
+tech_stack_decision:
+  database:
+    relational:
+      when: ["ACID要求", "复杂查询", "事务支持"]
+      options: ["PostgreSQL", "MySQL", "Oracle"]
+    
+    nosql:
+      when: ["高吞吐", "灵活模式", "地理分布"]
+      options: ["MongoDB", "Cassandra", "DynamoDB"]
+    
+    cache:
+      when: ["低延迟", "高并发读", "会话存储"]
+      options: ["Redis", "Memcached", "Hazelcast"]
+  
+  message_queue:
+    high_throughput:
+      options: ["Kafka", "Pulsar"]
+    
+    reliable_delivery:
+      options: ["RabbitMQ", "AWS SQS"]
+    
+    real_time:
+      options: ["Redis Streams", "NATS"]

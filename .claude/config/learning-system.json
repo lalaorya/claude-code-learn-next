@@ -1,0 +1,149 @@
+{
+  "version": "1.0.0",
+  "system_name": "Claude Code Learning System",
+  "created_at": "2024-08-24",
+  
+  "settings": {
+    "learning_sessions_dir": "~/learning-sessions",
+    "default_language": "zh-CN",
+    "auto_save_interval": 300,
+    "max_session_history": 10,
+    "enable_analytics": true
+  },
+  
+  "learning_defaults": {
+    "min_steps": 3,
+    "max_steps": 6,
+    "default_step_duration": 45,
+    "verification_required": true,
+    "allow_skip": false,
+    "adaptive_difficulty": true
+  },
+  
+  "step_types": {
+    "theory": {
+      "name": "理论学习",
+      "icon": "📚",
+      "default_duration": 45,
+      "verification_method": "explanation"
+    },
+    "source_analysis": {
+      "name": "源码分析",
+      "icon": "🔍",
+      "default_duration": 60,
+      "verification_method": "comprehension"
+    },
+    "practice": {
+      "name": "实践编码",
+      "icon": "💻",
+      "default_duration": 90,
+      "verification_method": "working_code"
+    },
+    "review": {
+      "name": "复习总结",
+      "icon": "📝",
+      "default_duration": 30,
+      "verification_method": "summary"
+    }
+  },
+  
+  "difficulty_levels": {
+    "beginner": {
+      "name": "初级",
+      "step_count": 3,
+      "guidance_level": "high",
+      "verification_strictness": "low"
+    },
+    "intermediate": {
+      "name": "中级",
+      "step_count": 4,
+      "guidance_level": "medium",
+      "verification_strictness": "medium"
+    },
+    "advanced": {
+      "name": "高级",
+      "step_count": 5,
+      "guidance_level": "low",
+      "verification_strictness": "high"
+    },
+    "expert": {
+      "name": "专家",
+      "step_count": 6,
+      "guidance_level": "minimal",
+      "verification_strictness": "very_high"
+    }
+  },
+  
+  "topic_categories": {
+    "programming_languages": {
+      "name": "编程语言",
+      "suggested_topics": [
+        "Go并发编程",
+        "Rust所有权",
+        "Python异步编程",
+        "JavaScript原型链"
+      ]
+    },
+    "frameworks": {
+      "name": "框架技术",
+      "suggested_topics": [
+        "React Hooks",
+        "Vue3 Composition API",
+        "Spring Boot",
+        "Django ORM"
+      ]
+    },
+    "system_design": {
+      "name": "系统设计",
+      "suggested_topics": [
+        "分布式系统",
+        "微服务架构",
+        "消息队列",
+        "缓存策略"
+      ]
+    },
+    "cloud_native": {
+      "name": "云原生",
+      "suggested_topics": [
+        "Kubernetes",
+        "Docker",
+        "Service Mesh",
+        "Serverless"
+      ]
+    }
+  },
+  
+  "prompts": {
+    "welcome_message": "🎓 欢迎使用 Claude Code 学习系统！让我们一起高效掌握技术知识。",
+    "completion_message": "🏆 恭喜完成学习！你已经掌握了新的技能。",
+    "encouragement_messages": [
+      "💪 加油！你做得很好！",
+      "🌟 继续保持，马上就要完成了！",
+      "👍 很棒的理解！",
+      "🎯 正确！让我们继续前进。"
+    ],
+    "hint_messages": [
+      "💡 提示：考虑一下这个概念的实际应用场景。",
+      "🔍 试着从另一个角度思考这个问题。",
+      "📌 回顾一下之前学过的相关概念。"
+    ]
+  },
+  
+  "analytics": {
+    "track_events": [
+      "session_start",
+      "session_complete",
+      "step_complete",
+      "question_asked",
+      "verification_passed",
+      "verification_failed"
+    ],
+    "metrics": [
+      "total_learning_time",
+      "average_step_duration",
+      "completion_rate",
+      "verification_success_rate",
+      "questions_per_session"
+    ]
+  }
+}

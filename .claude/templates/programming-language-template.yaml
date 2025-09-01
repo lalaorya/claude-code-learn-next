@@ -1,0 +1,194 @@
+# 编程语言学习模板
+# 适用于学习新的编程语言特性或概念
+
+template_name: "Programming Language Feature"
+category: "programming_languages"
+estimated_duration: "3-4 hours"
+difficulty: "intermediate"
+
+# 学习路径模板
+roadmap_template:
+  steps:
+    - step: 1
+      type: "theory"
+      title: "理解核心概念"
+      duration: 45
+      objectives:
+        - "掌握基本语法和语义"
+        - "理解设计理念和使用场景"
+        - "对比其他语言的类似特性"
+      resources:
+        - "官方文档"
+        - "语言规范"
+        - "入门教程"
+      tasks:
+        - "阅读官方文档的相关章节"
+        - "理解核心概念和术语"
+        - "运行基础示例代码"
+      verification:
+        type: "explanation"
+        questions:
+          - "这个特性解决了什么问题？"
+          - "与其他方案相比有什么优势？"
+          - "有哪些限制或注意事项？"
+
+    - step: 2
+      type: "source_analysis"
+      title: "深入实现原理"
+      duration: 60
+      objectives:
+        - "理解底层实现机制"
+        - "分析性能特征"
+        - "识别最佳实践"
+      resources:
+        - "源代码仓库"
+        - "技术博客"
+        - "性能分析文章"
+      tasks:
+        - "阅读相关源码实现"
+        - "理解数据结构和算法"
+        - "分析时间和空间复杂度"
+      verification:
+        type: "comprehension"
+        questions:
+          - "底层是如何实现的？"
+          - "有哪些性能考虑？"
+          - "常见的优化技巧是什么？"
+
+    - step: 3
+      type: "practice"
+      title: "实践应用"
+      duration: 90
+      objectives:
+        - "编写实际代码"
+        - "解决真实问题"
+        - "掌握调试技巧"
+      resources:
+        - "练习题库"
+        - "开源项目示例"
+        - "编码挑战网站"
+      tasks:
+        - "完成基础练习"
+        - "实现一个小项目"
+        - "重构现有代码"
+      verification:
+        type: "working_code"
+        requirements:
+          - "代码能正确运行"
+          - "处理边界情况"
+          - "符合语言惯例"
+
+    - step: 4
+      type: "review"
+      title: "总结与进阶"
+      duration: 30
+      objectives:
+        - "巩固所学知识"
+        - "识别知识盲点"
+        - "规划进阶学习"
+      tasks:
+        - "整理学习笔记"
+        - "编写技术博客"
+        - "分享学习心得"
+      verification:
+        type: "summary"
+        deliverables:
+          - "知识点总结"
+          - "最佳实践清单"
+          - "常见陷阱列表"
+
+# 问题池（用于动态生成验证问题）
+question_pool:
+  beginner:
+    - "这个特性的基本用法是什么？"
+    - "给出一个简单的使用示例"
+    - "什么时候应该使用这个特性？"
+  
+  intermediate:
+    - "解释这个特性的工作原理"
+    - "与替代方案相比有什么优缺点？"
+    - "如何处理常见的错误情况？"
+  
+  advanced:
+    - "如何优化性能？"
+    - "在大规模系统中如何应用？"
+    - "有哪些高级使用技巧？"
+
+# 代码模板
+code_templates:
+  basic_example: |
+    // 基础示例
+    // TODO: 根据具体语言特性填充
+    
+  practical_example: |
+    // 实际应用示例
+    // TODO: 展示真实场景的使用
+    
+  test_template: |
+    // 测试代码模板
+    // TODO: 编写单元测试
+
+# 学习资源推荐
+recommended_resources:
+  documentation:
+    - name: "官方文档"
+      type: "primary"
+      importance: "required"
+  
+  tutorials:
+    - name: "交互式教程"
+      type: "hands-on"
+      importance: "recommended"
+  
+  videos:
+    - name: "概念讲解视频"
+      type: "visual"
+      importance: "optional"
+  
+  books:
+    - name: "深入理解系列"
+      type: "comprehensive"
+      importance: "optional"
+
+# 评估标准
+assessment_criteria:
+  knowledge:
+    - "能否准确解释核心概念"
+    - "是否理解设计哲学"
+    - "能否识别适用场景"
+  
+  skills:
+    - "能否编写正确的代码"
+    - "是否遵循最佳实践"
+    - "能否调试和优化"
+  
+  application:
+    - "能否解决实际问题"
+    - "是否能集成到项目中"
+    - "能否教授他人"
+
+# 个性化调整规则
+adaptation_rules:
+  - condition: "user_experience == 'beginner'"
+    adjustments:
+      - "increase_guidance_level"
+      - "add_more_examples"
+      - "simplify_terminology"
+  
+  - condition: "user_experience == 'expert'"
+    adjustments:
+      - "skip_basic_concepts"
+      - "focus_on_advanced_topics"
+      - "add_performance_optimization"
+  
+  - condition: "learning_style == 'visual'"
+    adjustments:
+      - "add_diagrams"
+      - "include_videos"
+      - "use_flowcharts"
+  
+  - condition: "learning_style == 'hands-on'"
+    adjustments:
+      - "more_coding_exercises"
+      - "interactive_examples"
+      - "project_based_learning"

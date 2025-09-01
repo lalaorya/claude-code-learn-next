@@ -1,0 +1,114 @@
+# 框架技术学习模板
+# 适用于学习前端/后端框架
+
+template_name: "Framework Learning"
+category: "frameworks"
+estimated_duration: "4-5 hours"
+difficulty: "intermediate"
+
+roadmap_template:
+  steps:
+    - step: 1
+      type: "theory"
+      title: "框架概览与核心概念"
+      duration: 60
+      objectives:
+        - "理解框架的设计理念"
+        - "掌握核心概念和术语"
+        - "了解生态系统"
+      tasks:
+        - "阅读框架官方介绍"
+        - "理解核心架构"
+        - "搭建开发环境"
+      verification:
+        questions:
+          - "这个框架解决了什么问题？"
+          - "核心概念有哪些？"
+          - "与其他框架的区别是什么？"
+
+    - step: 2
+      type: "practice"
+      title: "创建第一个应用"
+      duration: 90
+      objectives:
+        - "掌握基本项目结构"
+        - "理解组件/模块系统"
+        - "学习数据流管理"
+      tasks:
+        - "使用脚手架创建项目"
+        - "实现基础功能"
+        - "理解项目配置"
+      verification:
+        type: "working_code"
+        requirements:
+          - "应用能正常运行"
+          - "实现CRUD功能"
+          - "正确的项目结构"
+
+    - step: 3
+      type: "practice"
+      title: "进阶特性实践"
+      duration: 90
+      objectives:
+        - "掌握高级特性"
+        - "性能优化"
+        - "最佳实践"
+      tasks:
+        - "实现路由管理"
+        - "状态管理集成"
+        - "性能优化实践"
+      verification:
+        deliverables:
+          - "完整的应用功能"
+          - "性能测试报告"
+          - "代码质量检查"
+
+    - step: 4
+      type: "practice"
+      title: "实战项目"
+      duration: 60
+      objectives:
+        - "构建真实应用"
+        - "集成第三方库"
+        - "部署上线"
+      tasks:
+        - "设计应用架构"
+        - "实现核心功能"
+        - "测试和部署"
+
+# 项目模板
+project_templates:
+  starter:
+    name: "入门项目"
+    description: "简单的CRUD应用"
+    features:
+      - "用户认证"
+      - "数据展示"
+      - "基础交互"
+  
+  intermediate:
+    name: "中级项目"
+    description: "完整的Web应用"
+    features:
+      - "复杂状态管理"
+      - "实时通信"
+      - "性能优化"
+  
+  advanced:
+    name: "高级项目"
+    description: "企业级应用"
+    features:
+      - "微前端架构"
+      - "SSR/SSG"
+      - "CI/CD集成"
+
+# 常见问题和解决方案
+common_issues:
+  - issue: "环境配置问题"
+    solution: "检查Node版本，清除缓存，重新安装依赖"
+  
+  - issue: "构建错误"
+    solution: "检查配置文件，查看错误日志，搜索issue"
+  
+  - issue: "性能问题"
+    solution: "使用开发者工具分析，实施懒加载，优化打包"
